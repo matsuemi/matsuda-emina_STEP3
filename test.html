@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>世界一甘いお店</title>
+  <link rel="stylesheet" href="test.css">
+</head>
+<body>
+
+ <header>
+     <h2>世界一甘いお店</h2>
+  </header>
+
+  <nav>
+   <ul>
+    <li><a href="section1">トップ</a></li>
+    <li><a href="section2">新着情報</a></li>
+    <li><a href="section3">おすすめのスイーツ</a></li>
+    <li><a href="section4">お問い合わせ</a></li>
+   </ul>
+  </nav>
+
+  <main>
+
+  <div class="form-group">
+    <form action="https://thenewgate.co.jp/" method="post">
+    <table border="4">
+    <tr>
+    <td style="text-align: center; font-weight: bold;">
+    <label form="name">お名前</label></td>
+    <td><input type="text" id="name" name="name" size="40" maxlength="40"></td>
+    </tr>
+
+    <tr>
+    <td style="text-align: center; font-weight: bold;">
+    <label for="shop">お近くのお店</label></td>
+    <td><select id="shop" name="shop">
+       <option value="area1">北海道・東北</option>
+       <option value="area2">関東</option>
+       <option value="area3">中部</option>
+       <option value="area4">関西</option>
+       <option value="area5">中国・四国</option>
+       <option value="area6">九州・沖縄</option>
+    </select></td>
+    </tr>
+
+    <tr>
+    <td style="text-align: center; font-weight: bold;">
+    <label for="tel">電話</label></td>
+    <td><input type="tel" id="phone" name="phone" size="40" maxlength="40"></td>
+</tr>
+    </td>
+
+    <tr>
+    <td style="text-align: center; font-weight: bold;">
+        <label for="phone">電話番号</label></td>
+    <td><input type="tel" id="phone" name="phone" size="40" maxlength="40"></td>
+    </tr>
+
+    <tr>
+    <td style="text-align: center; font-weight: bold;">
+    <label for="email">メールアドレス</label></td>
+    <td><input type="email" id="email" name="email" size="40" maxlength="40"></td>
+    </tr>
+    
+    <tr>
+    <td style="text-align: center; font-weight: bold;">
+        お問い合わせ種別</td>
+    <td>
+    <label>    
+    <input type="radio" name="contact_type" value="product">
+        商品について</label>
+        <input type="radio" name="contact_type" value="staff">
+        <label>従業員について</label>
+    </td>
+
+    <tr>
+    <td style="text-align: center; font-weight: bold;">
+    <label for="message">お問い合わせ内容</label></td>
+    <td><textarea id="message" name="message" rows="5" cols="30" placeholder="詳細を入力してください"></textarea></td>
+    </tr>
+
+    </table>
+
+    <br>
+    <button type="submit">送信</button>
+    </form>
+
+   </div>
+
+  </main>
+
+  <footer></footer>
+
+</body>
+</html>
+
+

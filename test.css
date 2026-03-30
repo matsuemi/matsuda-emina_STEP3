@@ -1,0 +1,61 @@
+body {
+    font-family: "Yu Gothic", "Helvetica", sans-serif;
+    background-color: #f9f9f9;
+    color: #333;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    max-width: 750px;
+  }
+
+  main, section, header, footer, nav {
+    padding: 15px;
+  }
+
+  header {
+    background-color: yellow;
+    color: black;
+    text-align: center;
+    width: 100%;
+    height: auto;
+  }
+
+  nav {
+    width: 200px;
+    background-color: #23efb9;
+    padding: 10px;
+    height: auto;
+  }
+
+  nav li {
+    margin-right: 10px;
+  }
+
+  main {
+    background-color: #f5e1b8;
+    flex: 1;
+    width: auto;
+    height: auto;
+  }
+
+  table {
+    width: auto;
+    margin: 0 auto;
+  }
+
+  button[type="submit"] {
+    display: block;
+    margin-left: auto;
+    margin-right: 30px;
+  }
+
+  footer {
+    background-color: #98979756;
+    padding: 40px;
+    width: 100%;
+    height: auto;
+  }
+
